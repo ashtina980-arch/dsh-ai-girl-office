@@ -1,0 +1,46 @@
+{
+  "name": "@ashtina980-arch/dsh-ai-girl-office",
+  "version": "1.1.0",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "main": "lib/index.js",
+  "description": "AI娘事务所 · 四套像素桌面与双立绘联动",
+  "icon": "icon.png",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  },
+  "author": "晴风",
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ashtina980-arch/dsh-ai-girl-office.git"
+  },
+  "files": [
+    "lib",
+    "assets/runtime",
+    "locale",
+    "icon.png",
+    "cordis.patch.yml",
+    "NOTICE",
+    "LICENSE",
+    "LICENSE-ARTWORK",
+    "README.en.md",
+    "docs"
+  ]
+}
