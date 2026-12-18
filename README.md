@@ -2,7 +2,7 @@
 
 [English](README.en.md) · [下载 v1.2.0](https://github.com/ashtina980-arch/dsh-ai-girl-office/releases/tag/v1.2.0) · [版本更新说明](CHANGELOG.md)
 
-AI娘事务所是为 DeepSeek Harness（DSH）网页版制作的像素风主题插件。它提供四套主题、十二张场景背景，每套主题都配有左右两幅角色立绘。
+AI娘事务所是为 DeepSeek Harness（DSH）制作的像素风主题插件。它提供四套主题、十二张场景背景，每套主题都配有左右两幅角色立绘。
 
 默认情况下，切换模型会同时切换背景和角色。如果你希望同一个项目始终使用同一套主题，可以按工作区绑定；如果只想保留喜欢的画面，也可以手动固定。
 
