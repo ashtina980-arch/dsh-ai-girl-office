@@ -6,7 +6,7 @@ Write code in an underwater palace or settle into a royal library for a long rea
 
 ![Whale Palace, Crystal Sanctuary, Royal Library and Starbell Academy](docs/gallery.webp)
 
-*Composite of the bundled scenes and default portraits, not a chat screenshot.*
+*Live screenshots of the plugin running in DSH, in the order of the table below (no conversation content shown). The four individual screenshots are stored under `screenshots/` and declared in `screenshots.json` for plugin markets.*
 
 | Family | Cast | Default scene | Alternatives |
 | --- | --- | --- | --- |
