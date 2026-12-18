@@ -1,6 +1,6 @@
 # AI娘事务所 · AI Girl Office
 
-[中文](README.md) · 晴风 (Qingfeng) · v1.1.0 · DeepSeek Harness Web
+[中文](README.md) · 晴风 (Qingfeng) · v1.2.0 · DeepSeek Harness Web
 
 Write code in an underwater palace or settle into a royal library for a long read. Choose a scene for each workspace, or let the portraits on both sides change with your model.
 
@@ -20,10 +20,10 @@ Write code in an underwater palace or settle into a royal library for a long rea
 For DSH `^0.3.0-rc.2`. Disable earlier Office versions, Abyssal Maid Atelier and other full-page skins first. No build step or separate styling patch is required.
 
 ```sh
-dsh plugin add https://github.com/ashtina980-arch/dsh-ai-girl-office/releases/download/v1.1.0/dsh-ai-girl-office-1.1.0.tgz
+dsh plugin add https://github.com/ashtina980-arch/dsh-ai-girl-office/releases/download/v1.2.0/dsh-ai-girl-office-1.2.0.tgz
 ```
 
-Alternatively, download the [release archive](https://github.com/ashtina980-arch/dsh-ai-girl-office/releases/tag/v1.1.0) and run `dsh plugin add ./dsh-ai-girl-office-1.1.0.tgz` in its directory. Follow DSH's prompts to enable the plugin and reload.
+Alternatively, download the [release archive](https://github.com/ashtina980-arch/dsh-ai-girl-office/releases/tag/v1.2.0) and run `dsh plugin add ./dsh-ai-girl-office-1.2.0.tgz` in its directory. Follow DSH's prompts to enable the plugin and reload.
 
 1. Open **事务所** at the top of the sidebar. The Office panel is in Chinese. Follow the model (default), bind a workspace or select a fixed theme. Unknown models use the fallback theme.
 2. Use **编辑皮肤** to pick a theme and select one of its three scenes. Changes to an inactive theme appear when you switch to it.

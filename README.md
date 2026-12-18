@@ -1,12 +1,12 @@
 # AI娘事务所 · AI Girl Office
 
-[English](README.en.md) · [下载 v1.1.0](https://github.com/ashtina980-arch/dsh-ai-girl-office/releases/tag/v1.1.0) · [版本更新说明](CHANGELOG.md)
+[English](README.en.md) · [下载 v1.2.0](https://github.com/ashtina980-arch/dsh-ai-girl-office/releases/tag/v1.2.0) · [版本更新说明](CHANGELOG.md)
 
 AI娘事务所是为 DeepSeek Harness（DSH）网页版制作的像素风主题插件。它提供四套主题、十二张场景背景，每套主题都配有左右两幅角色立绘。
 
 默认情况下，切换模型会同时切换背景和角色。如果你希望同一个项目始终使用同一套主题，可以按工作区绑定；如果只想保留喜欢的画面，也可以手动固定。
 
-> 当前公开版本为 **v1.1.0**。手机、阔折叠手机和平板的侧栏适配列入 v1.1.1，尚未发布。
+> 当前公开版本为 **v1.2.0**。手机、阔折叠手机和平板的侧栏适配仍在准备中，尚未发布。
 
 ## 主题预览
 
@@ -21,20 +21,20 @@ AI娘事务所是为 DeepSeek Harness（DSH）网页版制作的像素风主题�
 | Claude | 大小克劳德 | 王家藏书邸 | 炉火书房、彩窗长阶 |
 | Gemini | 猫猫 | 星铃魔法学园 | 月下观星台、紫藤钟楼 |
 
-## 安装 v1.1.0
+## 安装 v1.2.0
 
 插件声明的 DSH 兼容范围为 `^0.3.0-rc.2`。安装前，请停用旧版 AI娘事务所、深海女仆工坊或其他整页皮肤，避免多套样式同时生效。安装包已包含运行所需文件，无需自行编译或另装美化补丁。
 
 **在线安装**：在已安装 DSH 的电脑上打开终端，运行以下命令。
 
 ```sh
-dsh plugin add https://github.com/ashtina980-arch/dsh-ai-girl-office/releases/download/v1.1.0/dsh-ai-girl-office-1.1.0.tgz
+dsh plugin add https://github.com/ashtina980-arch/dsh-ai-girl-office/releases/download/v1.2.0/dsh-ai-girl-office-1.2.0.tgz
 ```
 
-**已下载安装包**：如果你已从 [GitHub 发布页](https://github.com/ashtina980-arch/dsh-ai-girl-office/releases/tag/v1.1.0) 下载 `.tgz` 文件，请在文件所在目录运行以下命令。两种安装方式任选其一。
+**已下载安装包**：如果你已从 [GitHub 发布页](https://github.com/ashtina980-arch/dsh-ai-girl-office/releases/tag/v1.2.0) 下载 `.tgz` 文件，请在文件所在目录运行以下命令。两种安装方式任选其一。
 
 ```sh
-dsh plugin add ./dsh-ai-girl-office-1.1.0.tgz
+dsh plugin add ./dsh-ai-girl-office-1.2.0.tgz
 ```
 
 安装完成后，按 DSH 提示启用插件并刷新页面。展开左侧栏，点击顶部的「事务所」即可打开设置面板。
@@ -61,7 +61,7 @@ dsh plugin add ./dsh-ai-girl-office-1.1.0.tgz
 
 主题设置和绑定关系保存在当前浏览器的 `localStorage`，自定义立绘保存在 `IndexedDB`。清除该站点的数据可能同时删除设置和图片，请自行保留立绘原图。
 
-v1.1.0 从 DSH 的模型选择状态或页面上的模型选择器读取模型名称，用于匹配主题，不再额外请求会话状态接口。插件只改变界面外观，不提供模型服务。
+插件从 DSH 的模型选择状态或页面上的模型选择器读取模型名称，用于匹配主题，不额外请求会话状态接口。插件只改变界面外观，不提供模型服务。
 
 ## 作者与许可
 
