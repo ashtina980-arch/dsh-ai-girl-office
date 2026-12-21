@@ -1,10 +1,10 @@
 {
   "name": "@ashtina980-arch/dsh-ai-girl-office",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "main": "lib/index.js",
-  "description": "AI娘事务所 · 四套像素桌面与双立绘联动",
+  "description": "AI娘事务所 · 六套像素主题、十八张场景背景与十二幅双立绘联动",
   "icon": "icon.png",
   "exports": {
     ".": "./lib/index.js",
@@ -34,13 +34,16 @@
   "files": [
     "lib",
     "assets/runtime",
+    "assets/fonts",
     "locale",
     "icon.png",
     "cordis.patch.yml",
     "NOTICE",
     "LICENSE",
     "LICENSE-ARTWORK",
+    "LICENSE-FUSION-PIXEL",
+    "README.md",
     "README.en.md",
-    "docs"
+    "CHANGELOG.md"
   ]
 }

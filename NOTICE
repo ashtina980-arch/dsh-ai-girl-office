@@ -2,18 +2,20 @@ AI娘事务所 (AI Girl Office)
 =========================================================
 
 修改与新增美术署名：晴风（@ashtina980-arch/dsh-ai-girl-office）。
-基于 Small-tailqwq 的深海女仆工坊修改，新增四套像素桌面、双立绘联动与事务所设置。
+基于 Small-tailqwq 的深海女仆工坊修改，现已扩展至六套像素主题、十八张场景背景、十二幅双立绘联动、统一像素字体与全局界面美化。
 上游来源：https://github.com/small-tailqwq/dsh-deep-whale/tree/main/maid-atelier
 
 保留深海女仆工坊的小肥鱼眼镜版、Q 版挂件和内嵌图标，署名见下方原文。
-小肥鱼左右默认立绘及白龙「雪夜炉台」「冬堡前庭」背景由用户提供；鲸鱼娘角色设计沿用下方署名链。
-事务所新增或重制：白龙、大克劳德、小克劳德、猫猫立绘；深海鲸宫、晶窟圣殿、
-王家藏书邸、星铃魔法学园场景画面；像素装饰、插件图标及窗口与 PWA 图标。
-后三个场景名称沿用上游。已移除上游启动错误页立绘、表情图标和旧桌面装饰，
-公开版 v1.1.0 移除额外状态接口调用，统一标题，预览使用包内立绘与场景合成。
-下方有关原版素材及路径的说明仅作溯源。
+小肥鱼左右默认立绘由用户提供；鲸鱼娘角色设计沿用下方署名链。
+事务所新增或重制：
+- 角色立绘：白龙、大克劳德、小克劳德、哈基米（猫猫）、智谱娘（GLM）、缪斯（大缪斯、小缪斯）。
+- 场景背景：深海鲸宫、王家藏书邸、星铃魔法学园、银灰总部（原景、云际研发廊、白花茶叙厅）、白龙王城（日光长廊、晴雪会客厅、苍穹御苑）、静林树屋（原景、圆窗书房、树屋露台）。
+- 界面装饰与展示资源：各主题像素边框、徽记、窗控装饰、插件图标、仓库宣传封面（docs/cover.webp）、主题实机预览截图（screenshots/01-deepseek.webp 至 06-muse.webp）及合集图（docs/gallery.webp）。
 
-代码适用 MIT（LICENSE）。所有美术，包括保留、新增、重制、内嵌及转换版本，
+已移除上游启动错误页立绘、表情图标和旧桌面装饰。原 GPT 主题「晶窟圣殿」及雪夜炉台、冬堡前庭已退出 v1.3.0 场景列表。
+公开版自 v1.1.0 起移除额外状态接口调用，统一标题。下方有关原版素材及路径的说明仅作溯源。
+
+代码适用 MIT（LICENSE）。所有美术，包括保留、新增、重制、内嵌、展示封面及转换版本，
 均适用 CC BY-NC-SA 4.0（署名—非商业性使用—相同方式共享），权利归各自作者。
 许可全文见 LICENSE-ARTWORK：https://creativecommons.org/licenses/by-nc-sa/4.0/
 
@@ -61,3 +63,40 @@ The preset plugin SVGs in assets/plugin-icons/ are included unchanged in the
 client stylesheet. These skin artwork assets retain LICENSE-ARTWORK terms.
 The timeline, read-aloud, connectors, office-preview, auto-resume and
 liveshare presets are original geometric drawings for this skin.
+
+
+--------------------------------------------------------------------------------
+v1.3.0 新增与重构主题素材声明
+--------------------------------------------------------------------------------
+
+深海鲸宫 · 月汐珠庭（DeepSeek）
+- 晴风（AI娘事务所）：重构深海蓝金配色体系，重绘珠母材质、连续金色镶边、双层主框、卷纹角饰及主题徽记。
+- 鲸鱼娘角色设计及既有立绘、场景背景沿用上游署名链。美术沿用 LICENSE-ARTWORK（CC BY-NC-SA 4.0）。
+
+银灰总部 · 天光档案（智谱 / GLM）
+- 晴风（AI娘事务所）：新增智谱娘左右双立绘与三张场景背景（原景、云际研发廊、白花茶叙厅），
+  建立银灰金属、白瓷与柔和织物材质体系，并绘制白花书翼徽记、装饰边框、面板及窗控素材。
+- 新增美术沿用 LICENSE-ARTWORK（CC BY-NC-SA 4.0）。
+
+白龙王城 / White Court（GPT，2026-12-21）
+- 日光长廊、晴雪会客厅、苍穹御苑由用户提供，保留 PNG 原始字节；原白龙角色、头像及上游署名不变。
+- 新增双角尖拱徽章、贝壳与百合冠饰、雕花线脚、织锦与窗控托框：AI 辅助绘制，分层抠图及九宫重组。
+- 美术沿用 LICENSE-ARTWORK（CC BY-NC-SA 4.0），代码沿用 LICENSE（MIT）。旧晶窟圣殿、雪夜炉台、冬堡前庭退出当前场景列表。
+
+静林树屋 · 晴窗来信（Muse，2026-12-19 ~ 2026-12-20）
+- 运行时立绘与场景按内容哈希登记、保留原始字节：
+  R1 大缪斯 68160fd5…e92.png（左）、R2 小缪斯 dd42a3c9…7f7.png（右）；
+  R3 默认原景 192e533c…499.png、R4 圆窗书房 f6652076…ac3.png、R5 树屋露台 78e2c94b…c51.png。
+- 晴风（AI娘事务所）：重绘胡桃木梁、浅木铭牌、深木笔槽、棉纸与书布纹样、
+  绿珐琅与栗红铜镶边九宫、错金嵌条、封信花冠、燕尾书签、林鸮邮戳及主题专属装饰素材。
+- 美术沿用 LICENSE-ARTWORK（CC BY-NC-SA 4.0）。
+
+仓库宣传封面与实机预览图（v1.3.0）
+- 仓库宣传封面（docs/cover.webp）：六位角色像素群像，由晴风（AI娘事务所）提供与整理，适用 LICENSE-ARTWORK（CC BY-NC-SA 4.0）。
+- 六套主题实机预览截图（screenshots/01-deepseek.webp 至 06-muse.webp）及合集图（docs/gallery.webp）：
+  截取自 AI娘事务所 v1.3.0 在 DeepSeek Harness 中的实际运行界面，适用 LICENSE-ARTWORK（CC BY-NC-SA 4.0）。
+
+内置字体 / Office Typography（全部主题）
+- Fusion Pixel 12px Prop zh_hans Regular (2026.08.11)，Copyright (c) 2022, TakWolf (https://takwolf.com)。
+  来源：https://github.com/TakWolf/fusion-pixel-font 。采用 dsh-pixel-font-only 1.0.0 配套的原始 WOFF2，未修改字库。
+  assets/fonts/ 下字体独立适用 SIL Open Font License 1.1（见 LICENSE-FUSION-PIXEL），不适用 MIT 或美术许可。
